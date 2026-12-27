@@ -14,6 +14,8 @@ Works with any game language and screen size. Show or hide: `Ctrl+Alt+P`. Income
 It is free and may show one line of ads. It goes online to check for updates (which it installs by itself) and ads,
 and to write to your own Discord channel if you connect it. Windows may warn about an unknown author: it is not signed.
 
+<img src="guia/en.png" width="720" alt="How to use Plant Alert, in 6 steps with pictures">
+
 ## Español
 Solo mira la pantalla del juego: no juega, no pulsa y no escribe por ti.
 1. Abre `PlantAlert.exe`. No se instala; la primera vez puede tardar unos 10 segundos.
@@ -24,6 +26,8 @@ Funciona con el juego en cualquier idioma y en cualquier pantalla. Mostrar u ocu
 Es gratis y puede mostrar una línea de anuncios. Usa internet para buscar actualizaciones (se instalan solas) y anuncios,
 y para escribir en tu propio canal de Discord si lo conectas. Windows puede avisar de autor desconocido: no está firmado.
 
+<img src="guia/es.png" width="720" alt="Cómo usar Plant Alert, en 6 pasos con imágenes">
+
 ## Português
 Só olha a tela do jogo: não joga, não clica e não digita por você.
 1. Abra o `PlantAlert.exe`. Sem instalação; a primeira vez pode levar uns 10 segundos.
@@ -33,6 +37,8 @@ Só olha a tela do jogo: não joga, não clica e não digita por você.
 Funciona com o jogo em qualquer idioma e em qualquer tela. Mostrar ou ocultar: `Ctrl+Alt+P`. A renda é aproximada.
 É grátis e pode mostrar uma linha de anúncios. Usa a internet para buscar atualizações (instaladas sozinhas) e anúncios,
 e para escrever no seu próprio canal do Discord, se você conectar. O Windows pode avisar de autor desconhecido: não é assinado.
+
+<img src="guia/pt.png" width="720" alt="Como usar o Plant Alert, em 6 passos com imagens">
 
 ---
 **Unofficial / No oficial / Não oficial.** Not made, approved or supported by the developers of ROB RUN. Check the game's
