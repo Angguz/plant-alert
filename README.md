@@ -9,7 +9,8 @@ It only looks at the game screen: it never plays, clicks or types for you.
 1. Open `PlantAlert.exe`. No installation; the first start can take about 10 seconds.
 2. Click **Add table** and mark the upgrades that table has. The % starts at 0 and only you change it.
 3. Open that table in the game until you hear the click. Repeat for each table.
-4. Go anywhere. An alarm sounds when a table is ready.
+4. Go anywhere. The plant grows with the timer and an alarm sounds when the table is ready.
+5. Not sure what to buy? **Calculator** tells you which upgrade pays off first.
 
 Works with any game language and screen size. Show or hide: `Ctrl+Alt+P`. Income figures are estimates.
 It is free and may show one line of ads. It goes online to check for updates (which it installs by itself) and ads,
@@ -23,7 +24,8 @@ Solo mira la pantalla del juego: no juega, no pulsa y no escribe por ti.
 1. Abre `PlantAlert.exe`. No se instala; la primera vez puede tardar unos 10 segundos.
 2. Pulsa **Agregar mesa** y marca las mejoras que tiene. El % empieza en 0 y solo lo cambias tú.
 3. Abre esa mesa en el juego hasta oír el tic. Repite con cada mesa.
-4. Vete a donde quieras. Suena una alarma cuando una mesa está lista.
+4. Vete a donde quieras. La planta crece con el tiempo y suena una alarma cuando la mesa está lista.
+5. ¿No sabes qué comprar? La **Calculadora** te dice qué mejora se paga antes.
 
 Funciona con el juego en cualquier idioma y en cualquier pantalla. Mostrar u ocultar: `Ctrl+Alt+P`. Los ingresos son aproximados.
 Es gratis y puede mostrar una línea de anuncios. Usa internet para buscar actualizaciones (se instalan solas) y anuncios,
@@ -37,7 +39,8 @@ Só olha a tela do jogo: não joga, não clica e não digita por você.
 1. Abra o `PlantAlert.exe`. Sem instalação; a primeira vez pode levar uns 10 segundos.
 2. Clique em **Adicionar mesa** e marque as melhorias dela. O % começa em 0 e só você muda.
 3. Abra essa mesa no jogo até ouvir o bipe. Repita com cada mesa.
-4. Vá para onde quiser. Um alarme toca quando uma mesa está pronta.
+4. Vá para onde quiser. A planta cresce com o tempo e um alarme toca quando a mesa está pronta.
+5. Não sabe o que comprar? A **Calculadora** diz qual melhoria se paga antes.
 
 Funciona com o jogo em qualquer idioma e em qualquer tela. Mostrar ou ocultar: `Ctrl+Alt+P`. A renda é aproximada.
 É grátis e pode mostrar uma linha de anúncios. Usa a internet para buscar atualizações (instaladas sozinhas) e anúncios,
