@@ -13,7 +13,8 @@ It only looks at the game screen: it never plays, clicks or types for you.
 
 Works with any game language and screen size. Show or hide: `Ctrl+Alt+P`. Income figures are estimates.
 It is free and may show one line of ads. It goes online to check for updates (which it installs by itself) and ads,
-and to write to your own Discord channel if you connect it. Windows may warn about an unknown author: it is not signed.
+to write to your own Discord channel if you connect it, and to count how many copies are open (a random number, the version
+and the language; it does not say who you are, and you can turn it off in ⚙). The first time, you must accept the terms. Windows may warn about an unknown author: it is not signed.
 
 <img src="guia/en.png" width="720" alt="How to use Plant Alert, in 6 steps with pictures">
 
@@ -26,7 +27,8 @@ Solo mira la pantalla del juego: no juega, no pulsa y no escribe por ti.
 
 Funciona con el juego en cualquier idioma y en cualquier pantalla. Mostrar u ocultar: `Ctrl+Alt+P`. Los ingresos son aproximados.
 Es gratis y puede mostrar una línea de anuncios. Usa internet para buscar actualizaciones (se instalan solas) y anuncios,
-y para escribir en tu propio canal de Discord si lo conectas. Windows puede avisar de autor desconocido: no está firmado.
+para escribir en tu propio canal de Discord si lo conectas y para contar cuántos programas hay abiertos (un número al azar, la
+versión y el idioma; no dice quién eres, y se apaga en ⚙). La primera vez hay que aceptar los términos. Windows puede avisar de autor desconocido: no está firmado.
 
 <img src="guia/es.png" width="720" alt="Cómo usar Plant Alert, en 6 pasos con imágenes">
 
@@ -39,10 +41,12 @@ Só olha a tela do jogo: não joga, não clica e não digita por você.
 
 Funciona com o jogo em qualquer idioma e em qualquer tela. Mostrar ou ocultar: `Ctrl+Alt+P`. A renda é aproximada.
 É grátis e pode mostrar uma linha de anúncios. Usa a internet para buscar atualizações (instaladas sozinhas) e anúncios,
-e para escrever no seu próprio canal do Discord, se você conectar. O Windows pode avisar de autor desconhecido: não é assinado.
+para escrever no seu próprio canal do Discord, se você conectar, e para contar quantos programas estão abertos (um número
+aleatório, a versão e o idioma; não diz quem você é, e dá para desligar em ⚙). Na primeira vez é preciso aceitar os termos. O Windows pode avisar de autor desconhecido: não é assinado.
 
 <img src="guia/pt.png" width="720" alt="Como usar o Plant Alert, em 6 passos com imagens">
 
 ---
 **Unofficial / No oficial / Não oficial.** Not made, approved or supported by the developers of ROB RUN. Check the game's
 rules before using it; you use it at your own risk. Open source components: [LICENSES.txt](LICENSES.txt).
+[Terms and conditions / Términos y condiciones / Termos e condições](TERMS.md).

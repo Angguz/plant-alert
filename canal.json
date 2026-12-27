@@ -1,7 +1,7 @@
 {
- "version": "1.0.3",
- "archivo": "https://raw.githubusercontent.com/Angguz/plant-alert/v1.0.3/PlantAlert.exe",
- "sha256": "feed6fc47c3e99ed00b119b45f4a6dfe5d8ad49b461b60228fe166fe20a18958",
+ "version": "1.0.4",
+ "archivo": "https://raw.githubusercontent.com/Angguz/plant-alert/v1.0.4/PlantAlert.exe",
+ "sha256": "7b8cd7edc0984ff9335af3207535f542747e8c1d85d8b9358aeb7f4f9eada29a",
  "precios": {
   "verde": 4000,
   "morada": 6000,
