@@ -1,0 +1,39 @@
+# Plant Alert
+
+Free plant timer for ROB RUN · Avisador de plantas gratis · Alerta de plantas grátis
+
+**[⬇ PlantAlert.exe](https://github.com/Angguz/plant-alert/raw/main/PlantAlert.exe)** (Windows 10 / 11) · Discord: **@lvpanconqueso1125**
+
+## English
+It only looks at the game screen: it never plays, clicks or types for you.
+1. Open `PlantAlert.exe`. No installation; the first start can take about 10 seconds.
+2. Click **Add table**, then open that table in the game until you hear the click. Repeat for each table.
+3. Go anywhere. An alarm sounds when a table is ready.
+
+Game in English and a 16:9 screen are required. Show or hide: `Ctrl+Alt+P`. Income figures are estimates.
+It is free and may show one line of ads. It goes online to check for updates (which it installs by itself) and ads,
+and to write to your own Discord channel if you connect it. Windows may warn about an unknown author: it is not signed.
+
+## Español
+Solo mira la pantalla del juego: no juega, no pulsa y no escribe por ti.
+1. Abre `PlantAlert.exe`. No se instala; la primera vez puede tardar unos 10 segundos.
+2. Pulsa **Agregar mesa** y abre esa mesa en el juego hasta oír el tic. Repite con cada mesa.
+3. Vete a donde quieras. Suena una alarma cuando una mesa está lista.
+
+Hace falta el juego en inglés y pantalla 16:9. Mostrar u ocultar: `Ctrl+Alt+P`. Los ingresos son aproximados.
+Es gratis y puede mostrar una línea de anuncios. Usa internet para buscar actualizaciones (se instalan solas) y anuncios,
+y para escribir en tu propio canal de Discord si lo conectas. Windows puede avisar de autor desconocido: no está firmado.
+
+## Português
+Só olha a tela do jogo: não joga, não clica e não digita por você.
+1. Abra o `PlantAlert.exe`. Sem instalação; a primeira vez pode levar uns 10 segundos.
+2. Clique em **Adicionar mesa** e abra essa mesa no jogo até ouvir o bipe. Repita com cada mesa.
+3. Vá para onde quiser. Um alarme toca quando uma mesa está pronta.
+
+É preciso o jogo em inglês e tela 16:9. Mostrar ou ocultar: `Ctrl+Alt+P`. A renda é aproximada.
+É grátis e pode mostrar uma linha de anúncios. Usa a internet para buscar atualizações (instaladas sozinhas) e anúncios,
+e para escrever no seu próprio canal do Discord, se você conectar. O Windows pode avisar de autor desconhecido: não é assinado.
+
+---
+**Unofficial / No oficial / Não oficial.** Not made, approved or supported by the developers of ROB RUN. Check the game's
+rules before using it; you use it at your own risk. Open source components: [LICENSES.txt](LICENSES.txt).

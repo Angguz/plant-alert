@@ -1,0 +1,11 @@
+{
+ "version": "1.0.0",
+ "archivo": "https://raw.githubusercontent.com/Angguz/plant-alert/v1.0.0/PlantAlert.exe",
+ "sha256": "b5fc8b4df31dde0e2087935a55773767e9d2254c3d225f2cf5b40aae79b56652",
+ "precios": {
+  "verde": 4000,
+  "morada": 6000,
+  "dorada": 8000
+ },
+ "anuncios": []
+}
