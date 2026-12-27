@@ -28,7 +28,7 @@ You are responsible for checking and following the rules of ROB RUN and of the s
 
 ## 5. What it looks at on your PC
 
-While it is watching, the program reads the image of the game window to recognise the table, the plant bars and the minimap. That image is analysed on your PC, is not sent to anyone, and no screenshots are saved; it may only save on your PC a small crop of the menu title, to recognise it in your language. It does not modify the game, read its memory or files, press keys or move the mouse. It does not record what you type: Windows itself reports the Ctrl + Alt + P shortcut.
+While it is watching, the program reads the image of the game window to recognise the table, the plant bars and the minimap. That image is analysed on your PC, is not sent to anyone, and no screenshots are saved, except two things that stay on your PC: a small crop of the menu title, to recognise it in your language, and the picture of the game's map, only if you click “Use the game's map”. It does not modify the game, read its memory or files, press keys or move the mouse. It does not record what you type: Windows itself reports the Ctrl + Alt + P shortcut.
 
 ## 6. What it saves on your PC
 
@@ -122,7 +122,7 @@ Eres responsable de revisar y cumplir las reglas de ROB RUN y del servidor donde
 
 ## 5. Qué mira en tu PC
 
-Mientras está vigilando, el programa lee la imagen de la ventana del juego para reconocer la mesa, las barras de las plantas y el minimapa. Esa imagen se analiza en tu PC, no se envía a nadie y no se guardan capturas; solo puede guardar en tu PC un recorte pequeño con el título del menú, para reconocerlo en tu idioma. No modifica el juego, no lee su memoria ni sus archivos, y no pulsa teclas ni mueve el ratón. No registra lo que escribes: el atajo Ctrl + Alt + P lo avisa Windows.
+Mientras está vigilando, el programa lee la imagen de la ventana del juego para reconocer la mesa, las barras de las plantas y el minimapa. Esa imagen se analiza en tu PC, no se envía a nadie y no se guardan capturas, salvo dos cosas que se quedan en tu PC: un recorte pequeño con el título del menú, para reconocerlo en tu idioma, y la foto del mapa del juego, solo si pulsas «Usar el mapa del juego». No modifica el juego, no lee su memoria ni sus archivos, y no pulsa teclas ni mueve el ratón. No registra lo que escribes: el atajo Ctrl + Alt + P lo avisa Windows.
 
 ## 6. Qué guarda en tu PC
 
@@ -216,7 +216,7 @@ Você é responsável por conferir e cumprir as regras do ROB RUN e do servidor 
 
 ## 5. O que ele olha no seu PC
 
-Enquanto está vigiando, o programa lê a imagem da janela do jogo para reconhecer a mesa, as barras das plantas e o minimapa. Essa imagem é analisada no seu PC, não é enviada a ninguém e não são guardadas capturas; ele só pode guardar no seu PC um pequeno recorte com o título do menu, para reconhecê-lo no seu idioma. Não modifica o jogo, não lê a memória nem os arquivos dele, não aperta teclas e não move o mouse. Não registra o que você digita: o atalho Ctrl + Alt + P é avisado pelo Windows.
+Enquanto está vigiando, o programa lê a imagem da janela do jogo para reconhecer a mesa, as barras das plantas e o minimapa. Essa imagem é analisada no seu PC, não é enviada a ninguém e não são guardadas capturas, exceto duas coisas que ficam no seu PC: um pequeno recorte com o título do menu, para reconhecê-lo no seu idioma, e a foto do mapa do jogo, só se você clicar em “Usar o mapa do jogo”. Não modifica o jogo, não lê a memória nem os arquivos dele, não aperta teclas e não move o mouse. Não registra o que você digita: o atalho Ctrl + Alt + P é avisado pelo Windows.
 
 ## 6. O que ele guarda no seu PC
 
