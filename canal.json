@@ -1,11 +1,20 @@
 {
- "version": "1.2.1",
- "archivo": "https://raw.githubusercontent.com/Angguz/plant-alert/v1.2.1/PlantAlert.exe",
- "sha256": "750fa533fddfdea40341f0a594892aa933caecf89f23d0849c415247cd34b770",
+ "version": "1.3.0",
+ "archivo": "https://raw.githubusercontent.com/Angguz/plant-alert/v1.3.0/PlantAlert.exe",
+ "sha256": "b7179cb3122963e9915a0ca50d6ab26e0877cc8198f4bae153c3d3bfe384ec2b",
+ "minima": "1.3.0",
  "precios": {
   "verde": 4000,
   "morada": 6000,
   "dorada": 8000
  },
- "anuncios": []
+ "anuncios": [
+  {
+   "es": "Actualización importante: cierra y abre Plant Alert",
+   "en": "Important update: close and reopen Plant Alert",
+   "pt": "Atualização importante: feche e abra o Plant Alert",
+   "enlace": "https://github.com/Angguz/plant-alert",
+   "antes_de": "1.3.0"
+  }
+ ]
 }
