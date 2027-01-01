@@ -4,6 +4,8 @@ Free plant timer for ROB RUN · Avisador de plantas gratis · Alerta de plantas 
 
 **[⬇ PlantAlert.exe](https://github.com/Angguz/plant-alert/raw/main/PlantAlert.exe)** (Windows 10 / 11) · Discord: **@lvpanconqueso1125**
 
+**Website: [robrunfarm.com](https://robrunfarm.com/)** · ROB RUN guides, calculators and server schedule
+
 ## English
 It only looks at the game screen: it never plays, clicks or types for you.
 1. Open `PlantAlert.exe`. No installation; the first start can take about 10 seconds.
@@ -11,6 +13,8 @@ It only looks at the game screen: it never plays, clicks or types for you.
 3. Open that table in the game until you hear the click. Repeat for each table.
 4. Go anywhere. The plant grows with the timer and an alarm sounds when the table is ready.
 5. Not sure what to buy? **Calculator** tells you which upgrade pays off first.
+
+Guides: [Grow Room](https://robrunfarm.com/guide) · [plant locations](https://robrunfarm.com/areas) · [server schedule](https://robrunfarm.com/server-schedule) · [timer in your browser](https://robrunfarm.com/timer)
 
 Works with any game language and screen size. Show or hide: `Ctrl+Alt+P`. Income figures are estimates.
 It is free and may show one line of ads. It goes online to check for updates (which it installs by itself) and ads,
@@ -27,6 +31,8 @@ Solo mira la pantalla del juego: no juega, no pulsa y no escribe por ti.
 4. Vete a donde quieras. La planta crece con el tiempo y suena una alarma cuando la mesa está lista.
 5. ¿No sabes qué comprar? La **Calculadora** te dice qué mejora se paga antes.
 
+Guías: [Grow Room](https://robrunfarm.com/es/guia) · [dónde hay plantas](https://robrunfarm.com/es/zonas) · [horario de servidores](https://robrunfarm.com/es/horario-servidores) · [avisador en el navegador](https://robrunfarm.com/es/avisador)
+
 Funciona con el juego en cualquier idioma y en cualquier pantalla. Mostrar u ocultar: `Ctrl+Alt+P`. Los ingresos son aproximados.
 Es gratis y puede mostrar una línea de anuncios. Usa internet para buscar actualizaciones (se instalan solas) y anuncios,
 para escribir en tu propio canal de Discord si lo conectas y para contar cuántos programas hay abiertos (un número al azar, la
@@ -41,6 +47,8 @@ Só olha a tela do jogo: não joga, não clica e não digita por você.
 3. Abra essa mesa no jogo até ouvir o bipe. Repita com cada mesa.
 4. Vá para onde quiser. A planta cresce com o tempo e um alarme toca quando a mesa está pronta.
 5. Não sabe o que comprar? A **Calculadora** diz qual melhoria se paga antes.
+
+Guias: [Grow Room](https://robrunfarm.com/pt/guia) · [onde há plantas](https://robrunfarm.com/pt/areas) · [horário dos servidores](https://robrunfarm.com/pt/horario-servidores) · [alerta no navegador](https://robrunfarm.com/pt/alerta)
 
 Funciona com o jogo em qualquer idioma e em qualquer tela. Mostrar ou ocultar: `Ctrl+Alt+P`. A renda é aproximada.
 É grátis e pode mostrar uma linha de anúncios. Usa a internet para buscar atualizações (instaladas sozinhas) e anúncios,
