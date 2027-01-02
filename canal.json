@@ -15,5 +15,20 @@
    "enlace": "https://github.com/Angguz/plant-alert",
    "antes_de": "1.3.0"
   }
- ]
+ ],
+ "tienda": {
+  "enlace": "https://ko-fi.com/robrunfarm",
+  "articulos": {
+   "perro": "9fd09ad755",
+   "conejo": "7b23dbbef7",
+   "zorro": "f6a6426995",
+   "panda": "1bc33477a3",
+   "mapache": "fd9b308f81",
+   "capibara": "0479347cf1",
+   "ajolote": "73eff5daff",
+   "dino": "4e42c2de58",
+   "dragon": "f991bb4637",
+   "glacial": "9199ea075e"
+  }
+ }
 }
