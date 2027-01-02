@@ -1,6 +1,6 @@
 # Terms and conditions
 
-December 27, 2026
+January 2, 2027
 
 ## In short
 
@@ -8,6 +8,7 @@ December 27, 2026
 - It only looks at the game screen on your PC. It does not play, press keys or send images.
 - It counts how many copies are open using a random number that does not say who you are. You can turn it off in ⚙.
 - It updates itself and may show one line of ads.
+- Plant alerts are free. Some pets are bought with real money; they are only decoration.
 - You use it at your own risk.
 
 ## 1. What you accept
@@ -50,7 +51,7 @@ You can turn it off in ⚙ › “Count my use” at any time, and the program k
 
 ## 9. Internet connection
 
-The program connects to GitHub to look for versions and ads, to the counter server and, if you connect it, to Discord. As with any connection, those services receive technical data, such as the IP address, and handle it under their own privacy policies. The author does not store it.
+The program connects to GitHub to look for versions and ads, to the counter server, to the purchase server if you buy a pet and, if you connect it, to Discord. As with any connection, those services receive technical data, such as the IP address, and handle it under their own privacy policies. The author does not store it.
 
 ## 10. Discord alerts
 
@@ -92,9 +93,18 @@ If something important changes, above all what data is sent, the program will sh
 
 You can ask what is stored, ask for it to be deleted, or stop accepting these terms whenever you like: turn the counter off and delete the program and its folder. Because the number does not say who you are, it has to be deleted from your own program. For any question, write to the author on Discord: @lvpanconqueso1125.
 
+## 20. Optional purchases
+
+The timer and the alarm are free. Some pets and donations are paid with real money, with the price shown before you pay. They are decorations for this program: they give nothing in ROB RUN and no advantage in the game.
+- Payment is made on Ko-fi, with PayPal or card, under their terms. The program does not see your card details. The author sees on Ko-fi the name, email and message you leave.
+- Each purchase works on one PC. It is recognised by an ID worked out on your PC, which does not say who you are.
+- When you buy or click “My purchases”, the program asks for the email on your receipt and sends that ID and a fingerprint of the email (not the email) to the author's purchase server, on Cloudflare. Ko-fi reports each payment there. It stores the notice number, the fingerprint, the ID, the pet and the date, so the pet can be given back to you if you lose it.
+- If a paid pet does not arrive or you change PC, write to the author, who will deliver it or refund you.
+- If you are a minor, ask your parent or guardian for permission before paying.
+
 # Términos y condiciones
 
-27 de diciembre de 2026
+2 de enero de 2027
 
 ## En pocas palabras
 
@@ -102,6 +112,7 @@ You can ask what is stored, ask for it to be deleted, or stop accepting these te
 - Solo mira la pantalla del juego en tu PC. No juega, no pulsa teclas y no envía imágenes.
 - Cuenta cuántos programas hay abiertos con un número al azar que no dice quién eres. Puedes apagarlo en ⚙.
 - Se actualiza solo y puede mostrar una línea de anuncios.
+- Avisar de tus plantas es gratis. Algunas mascotas se compran con dinero real; son solo adorno.
 - Lo usas bajo tu responsabilidad.
 
 ## 1. Qué aceptas
@@ -144,7 +155,7 @@ Se apaga en ⚙ › «Contar mi uso», cuando quieras, y el programa sigue funci
 
 ## 9. Conexión a internet
 
-El programa se conecta a GitHub para buscar versiones y anuncios, al servidor del contador y, si lo conectas, a Discord. Como en cualquier conexión, esos servicios reciben datos técnicos, como la dirección IP, y los tratan según sus propias políticas de privacidad. El autor no los guarda.
+El programa se conecta a GitHub para buscar versiones y anuncios, al servidor del contador, al de compras si compras una mascota y, si lo conectas, a Discord. Como en cualquier conexión, esos servicios reciben datos técnicos, como la dirección IP, y los tratan según sus propias políticas de privacidad. El autor no los guarda.
 
 ## 10. Avisos por Discord
 
@@ -186,9 +197,18 @@ Si cambia algo importante, sobre todo qué datos se envían, el programa te most
 
 Puedes preguntar qué se guarda, pedir que se borre o dejar de aceptar estos términos cuando quieras: apaga el contador y borra el programa y su carpeta. Como el número no dice quién eres, para borrarlo hay que hacerlo desde tu programa. Para cualquier duda, escribe al autor en Discord: @lvpanconqueso1125.
 
+## 20. Compras opcionales
+
+El cronómetro y la alarma son gratis. Algunas mascotas y las donaciones se pagan con dinero real, con el precio a la vista antes de pagar. Son adornos de este programa: no dan nada en ROB RUN ni ventajas en el juego.
+- El pago se hace en Ko-fi, con PayPal o tarjeta y sus condiciones. El programa no ve los datos de tu tarjeta. El autor ve en Ko-fi el nombre, el correo y el mensaje que dejes.
+- Cada compra sirve en un solo PC. Se reconoce por un ID calculado en tu PC, que no dice quién eres.
+- Al comprar o pulsar «Mis compras», el programa pide el correo de tu recibo y envía ese ID y una huella del correo (no el correo) al servidor de compras del autor, en Cloudflare. Ko-fi avisa allí de cada pago. Se guardan el número del aviso, la huella, el ID, la mascota y la fecha, para poder devolvértela si la pierdes.
+- Si una mascota pagada no llega o cambias de PC, escribe al autor: la entrega o te devuelve el dinero.
+- Si eres menor de edad, pide permiso a tu padre, madre o tutor antes de pagar.
+
 # Termos e condições
 
-27 de dezembro de 2026
+2 de janeiro de 2027
 
 ## Em poucas palavras
 
@@ -196,6 +216,7 @@ Puedes preguntar qué se guarda, pedir que se borre o dejar de aceptar estos té
 - Só olha a tela do jogo no seu PC. Não joga, não aperta teclas e não envia imagens.
 - Conta quantos programas estão abertos com um número aleatório que não diz quem você é. Você pode desligar em ⚙.
 - Atualiza sozinho e pode mostrar uma linha de anúncios.
+- Os avisos das plantas são grátis. Alguns mascotes são comprados com dinheiro real; são só enfeite.
 - O uso é por sua conta e risco.
 
 ## 1. O que você aceita
@@ -238,7 +259,7 @@ Você pode desligar em ⚙ › “Contar meu uso” quando quiser, e o programa 
 
 ## 9. Conexão com a internet
 
-O programa se conecta ao GitHub para buscar versões e anúncios, ao servidor do contador e, se você conectar, ao Discord. Como em qualquer conexão, esses serviços recebem dados técnicos, como o endereço IP, e os tratam conforme suas próprias políticas de privacidade. O autor não os guarda.
+O programa se conecta ao GitHub para buscar versões e anúncios, ao servidor do contador, ao de compras se você comprar um mascote e, se você conectar, ao Discord. Como em qualquer conexão, esses serviços recebem dados técnicos, como o endereço IP, e os tratam conforme suas próprias políticas de privacidade. O autor não os guarda.
 
 ## 10. Avisos no Discord
 
@@ -279,3 +300,12 @@ Se mudar algo importante, principalmente quais dados são enviados, o programa m
 ## 19. Seus direitos e contato
 
 Você pode perguntar o que é guardado, pedir que seja apagado ou deixar de aceitar estes termos quando quiser: desligue o contador e apague o programa e sua pasta. Como o número não diz quem você é, ele precisa ser apagado pelo seu próprio programa. Para qualquer dúvida, escreva ao autor no Discord: @lvpanconqueso1125.
+
+## 20. Compras opcionais
+
+O cronômetro e o alarme são grátis. Alguns mascotes e as doações são pagos com dinheiro real, com o preço à vista antes de pagar. São enfeites deste programa: não dão nada no ROB RUN nem vantagens no jogo.
+- O pagamento é feito no Ko-fi, com PayPal ou cartão e as condições deles. O programa não vê os dados do seu cartão. O autor vê no Ko-fi o nome, o e-mail e a mensagem que você deixar.
+- Cada compra serve em um só PC. Ela é reconhecida por um ID calculado no seu PC, que não diz quem você é.
+- Ao comprar ou tocar em “Minhas compras”, o programa pede o e-mail do seu recibo e envia esse ID e uma impressão digital do e-mail (não o e-mail) ao servidor de compras do autor, na Cloudflare. O Ko-fi avisa ali cada pagamento. Ficam guardados o número do aviso, a impressão digital, o ID, o mascote e a data, para poder devolvê-lo se você o perder.
+- Se um mascote pago não chegar ou você trocar de PC, escreva ao autor: ele entrega ou devolve o dinheiro.
+- Se você é menor de idade, peça permissão ao seu pai, mãe ou responsável antes de pagar.
